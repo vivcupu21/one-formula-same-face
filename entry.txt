@@ -1,0 +1,7 @@
+SAME FACE,ONE FORMULA—copy locks verbatim,change only [slots].
+FACE:Mara Venn,34,oval face,wide-set almond hazel eyes(1 eye-width apart),straight brows,narrow nose,scar left jaw,lower lip full,warm-olive skin+pores,black centre-part hair to collarbone,no fringe.
+STYLE+LIGHT:35mm Portra400,fine grain,muted teal/amber/cream,window key camera-left 45°,amber rim right,low contrast,5200K,no filter/HDR/plastic skin.
+TEMPLATE:[FACE]+[STYLE+LIGHT],[SCENE=café],[POSE=seated,chin level],[WARDROBE=rust coat],[CAMERA=50mm,eye-level,waist-up],same seed/face-ref;negative:lookalike,glamour,neon.
+3 SCENES,locks fixed:1 café rain,rust coat,looks left;2 dawn market,teal scarf,holds oranges;3 library dusk,cream knit,reads—same scar/eyes/hairline,left key/right rim.
+REUSE:swap FACE only;keep style,light,slots,checklist,any character.
+CHECK,reject any FAIL:eye shape/spacing?scar/hairline/brow/nose/lip same?key left,rim right,5200K?palette teal/amber/cream,no creep?grain/pores,no plastic?hands 5 fingers?
